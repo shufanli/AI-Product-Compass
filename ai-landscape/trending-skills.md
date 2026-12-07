@@ -2,7 +2,7 @@
 
 每周自动收集 ClawHub（clawhub.ai）上最火爆的 10 个 OpenClaw Skills，帮助 AI 产品经理了解 AI Agent 生态动态。
 
-> 最后更新：2026-11-30
+> 最后更新：2026-12-07
 
 ---
 
@@ -10,16 +10,16 @@
 
 | 排名 | Skill 名称 | 下载量 | 描述 |
 |:----:|-----------|------:|------|
-| 1 | **self-improving agent** | 496,381 | Captures and maintains learnings, errors, and corrections. Use when a command fails, the user corrects an assumption, a capability is missing, knowledge is outdated, or a better approach is found. Review relevant saved guidance before major tasks, reuse, and promotion; revalidate it according to wha |
-| 2 | **Skill Vetter** | 285,188 | Security-first skill vetting for AI agents. Use before installing any skill from ClawdHub, GitHub, or other sources. Checks for red flags, permission scope, and suspicious patterns. |
-| 3 | **Self-Improving + Proactive Agent** | 216,514 | Self-reflection + Self-criticism + Self-learning + Self-organizing memory. Agent evaluates its own work, catches mistakes, and improves permanently. Use when... |
-| 4 | **Gog** | 200,980 | Google Workspace CLI for Gmail, Calendar, Drive, Contacts, Sheets, and Docs. |
-| 5 | **Github** | 206,903 | Interact with GitHub using the `gh` CLI. Use `gh issue`, `gh pr`, `gh run`, and `gh api` for issues, PRs, CI runs, and advanced queries. |
-| 6 | **ontology** | 202,719 | Typed knowledge graph for structured agent memory and composable skills. Use when creating/querying entities (Person, Project, Task, Event, Document), linkin... |
-| 7 | **Proactive Agent** | 181,189 | Transform AI agents from task-followers into proactive partners that anticipate needs and continuously improve. Now with WAL Protocol, Working Buffer, Autonomous Crons, and battle-tested patterns. Part of the Hal Stack 🦞 |
-| 8 | **Multi Search Engine** | 166,877 | Multi search engine integration with 16 engines (7 CN + 9 Global). Supports advanced search operators, time filters, site search, privacy engines, and Wolfra... |
-| 9 | **Weather** | 175,001 | Get current weather and forecasts (no API key required). |
-| 10 | **SkillScan** | 184,096 | Security gate for skills. Every new skill MUST pass SkillScan before use. Activate on any install, load, add, evaluate, or safety question about a skill. On... |
+| 1 | **self-improving agent** | 497,635 | Captures and maintains learnings, errors, and corrections. Use when a command fails, the user corrects an assumption, a capability is missing, knowledge is outdated, or a better approach is found. Review relevant saved guidance before major tasks, reuse, and promotion; revalidate it according to wha |
+| 2 | **Skill Vetter** | 286,134 | Security-first skill vetting for AI agents. Use before installing any skill from ClawdHub, GitHub, or other sources. Checks for red flags, permission scope, and suspicious patterns. |
+| 3 | **Self-Improving + Proactive Agent** | 217,062 | Self-reflection + Self-criticism + Self-learning + Self-organizing memory. Agent evaluates its own work, catches mistakes, and improves permanently. Use when... |
+| 4 | **Gog** | 201,434 | Google Workspace CLI for Gmail, Calendar, Drive, Contacts, Sheets, and Docs. |
+| 5 | **Github** | 207,503 | Interact with GitHub using the `gh` CLI. Use `gh issue`, `gh pr`, `gh run`, and `gh api` for issues, PRs, CI runs, and advanced queries. |
+| 6 | **ontology** | 203,090 | Typed knowledge graph for structured agent memory and composable skills. Use when creating/querying entities (Person, Project, Task, Event, Document), linkin... |
+| 7 | **Proactive Agent** | 181,667 | Transform AI agents from task-followers into proactive partners that anticipate needs and continuously improve. Now with WAL Protocol, Working Buffer, Autonomous Crons, and battle-tested patterns. Part of the Hal Stack 🦞 |
+| 8 | **Multi Search Engine** | 167,330 | Multi search engine integration with 16 engines (7 CN + 9 Global). Supports advanced search operators, time filters, site search, privacy engines, and Wolfra... |
+| 9 | **Weather** | 175,438 | Get current weather and forecasts (no API key required). |
+| 10 | **SkillScan** | 184,243 | Security gate for skills. Every new skill MUST pass SkillScan before use. Activate on any install, load, add, evaluate, or safety question about a skill. On... |
 
 ---
 
@@ -36,4 +36,4 @@
 
 | 日期 | 变更摘要 |
 |------|---------|
-| 2026-11-30 | 本周 Top 10 热门 Skills 更新 |
+| 2026-12-07 | 本周 Top 10 热门 Skills 更新 |
